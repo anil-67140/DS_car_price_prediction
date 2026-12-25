@@ -1,0 +1,11 @@
+make,model,version,assembly,registered_city,transmission,make_year,cc,mileage,price,predicted,pct_error,price_band,age_group
+Suzuki,Wagon R,VXL,Local,Lahore,Manual,2018.0,1000.0,48000.0,160000.0,1520769.0790829507,850.4806744268443,cheapest,0-3
+Toyota,Corolla,GLi Automatic 1.3 VVTi,Local,Lahore,Automatic,2016.0,1300.0,115000.0,310000.0,2595202.182739317,737.1619944320378,cheapest,4-7
+Toyota,Vitz,F 1.5,Imported,Karachi,Automatic,2014.0,1500.0,68000.0,395000.0,2736356.956222542,592.748596512036,cheapest,4-7
+Toyota,Corolla,Altis Automatic 1.6,Local,Un-Registered,Automatic,2018.0,1600.0,35000.0,500000.0,3394920.9106204556,578.984182124091,cheapest,0-3
+Toyota,Corolla,GLi Automatic 1.6 VVTi,Local,Islamabad,Automatic,2013.0,1600.0,65000.0,360000.0,2354558.130500868,554.04392513913,cheapest,8-12
+Honda,Civic,VTi Oriel Prosmatec 1.8 i-VTEC,Local,Lahore,Automatic,2010.0,1800.0,150000.0,300000.0,1891282.5486062586,530.4275162020862,cheapest,8-12
+Honda,Vezel,X,Imported,Un-Registered,Automatic,2021.0,1500.0,100.0,840000.0,5237815.689311785,523.5494868228316,cheapest,0-3
+Suzuki,Cultus,Euro II (CNG),Local,Lahore,Manual,2011.0,1000.0,100000.0,160000.0,965557.7001616237,503.4735626010148,cheapest,8-12
+Suzuki,Alto,VXR,Local,Karachi,Manual,2012.0,1000.0,70000.0,130000.0,784175.6116720693,503.2120089785148,cheapest,8-12
+Honda,Civic,VTi 1.8 i-VTEC,Local,Lahore,Automatic,2013.0,1800.0,60000.0,400000.0,2372244.259644099,493.0610649110248,cheapest,8-12

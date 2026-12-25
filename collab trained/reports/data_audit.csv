@@ -1,0 +1,11 @@
+,dtype,missing,missing_%,unique,example
+Make,object,0,0.0,52,Mitsubishi
+Model,object,0,0.0,280,Minica
+Version,object,0,0.0,1328,Black Minica
+Make_Year,int64,0,0.0,32,2019
+CC,int64,0,0.0,80,660
+Assembly,object,0,0.0,2,Imported
+Mileage,int64,0,0.0,8132,68000
+Registered City,object,0,0.0,182,Lahore
+Transmission,object,0,0.0,2,Automatic
+Price,float64,0,0.0,2156,1065000.0

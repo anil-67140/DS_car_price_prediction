@@ -28,3 +28,6 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 .DS_Store
+
+collab trained/models/*
+!collab trained/models/.gitkeep

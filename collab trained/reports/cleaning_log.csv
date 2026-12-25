@@ -1,0 +1,5 @@
+step,rows,removed
+raw data,72655,0
+drop exact duplicates,71148,1507
+price within 1 lakh to 10 crore,71148,0
+valid model year,71148,0
