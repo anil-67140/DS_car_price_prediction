@@ -1,0 +1,146 @@
+name,company,year,kms_driven,fuel_type,price_inr,kms_suspect,source_row
+Audi Q7,Audi,2014,16934.0,Diesel,500000.0,False,17
+Maruti Suzuki Alto 800,Maruti,2014,35550.0,Petrol,160000.0,False,19
+Mahindra Bolero DI,Mahindra,2017,23452.0,Diesel,180000.0,False,29
+Mahindra Scorpio S10 4WD,Mahindra,2015,48508.0,Diesel,250000.0,False,31
+Maruti Suzuki Swift Vdi BSIII,Maruti,2017,15487.0,Petrol,180000.0,False,32
+Renault Duster 110 PS RxZ Diesel Plus,Renault,2012,38000.0,Diesel,501000.0,False,39
+Mahindra Scorpio S10,Mahindra,2015,35000.0,Diesel,395000.0,False,56
+Maruti Suzuki Swift VXi 1.2 ABS BS IV,Maruti,2017,30874.0,Petrol,220000.0,False,57
+Maruti Suzuki Wagon R LX BS IV,Maruti,2013,29685.0,Petrol,85000.0,False,59
+Mahindra Scorpio SLE BS IV,Mahindra,2012,19000.0,Diesel,570000.0,False,65
+Renault Duster 110PS Diesel RxZ,Renault,2012,35000.0,Diesel,501000.0,False,71
+Hyundai i20 Magna,Hyundai,2009,32000.0,Petrol,195000.0,False,87
+Hyundai Verna Fluidic New,Hyundai,2015,35000.0,Diesel,525000.0,False,103
+Ford EcoSport Titanium 1.5L TDCi,Ford,2014,44000.0,Diesel,550000.0,False,106
+Maruti Suzuki Alto LXi BS III,Maruti,2012,14000.0,Petrol,155000.0,False,109
+Maruti Suzuki Dzire VDI,Maruti,2015,104000.0,Diesel,450000.0,False,121
+Honda Amaze 1.5 S i DTEC,Honda,2013,45000.0,Diesel,299000.0,False,129
+Toyota Corolla,Toyota,2009,26000.0,Unknown,275000.0,False,132
+Ford EcoSport Trend 1.5L TDCi,Ford,2016,24330.0,Diesel,830000.0,False,134
+Hyundai i20 Asta 1.2,Hyundai,2009,65480.0,Petrol,210000.0,False,135
+Maruti Suzuki Swift Dzire VXi 1.2 BS IV,Maruti,2013,41000.0,Petrol,340000.0,False,136
+Hindustan Motors Ambassador,Hindustan Motors,2000,200000.0,Diesel,70000.0,False,139
+Toyota Innova 2.5 GX BS IV 7 STR,Toyota,2012,99000.0,Diesel,849999.0,False,142
+Mahindra Scorpio,Mahindra,2015,22000.0,Diesel,984999.0,False,146
+Hyundai i20 Sportz 1.4 CRDI,Hyundai,2014,60000.0,Diesel,370000.0,False,163
+Chevrolet Beat LS Diesel,Chevrolet,2011,45000.0,Diesel,145000.0,False,166
+Mahindra Scorpio S10,Mahindra,2015,97200.0,Diesel,900000.0,False,174
+Maruti Suzuki Wagon R,Maruti,2012,44000.0,Petrol,199999.0,False,180
+Hyundai i20,Hyundai,2009,31000.0,Petrol,199000.0,False,182
+Tata Indigo eCS LX TDI BS III,Tata,2016,175430.0,Diesel,320000.0,False,183
+Maruti Suzuki Ciaz VXi Plus,Maruti,2016,3350.0,Petrol,700000.0,False,191
+Maruti Suzuki Zen VX,Maruti,2000,60000.0,Petrol,55000.0,False,192
+Tata Nano Cx BSIV,Tata,2013,2200.0,Petrol,40000.0,False,201
+Hyundai Grand i10 Sportz O 1.2 Kappa VTVT,Hyundai,2014,20000.0,Petrol,365000.0,False,212
+Hyundai i20 Active 1.2 SX,Hyundai,2015,18000.0,Petrol,500000.0,False,213
+Maruti Suzuki SX4,Maruti,2012,46000.0,Diesel,265000.0,False,219
+Mahindra Jeep CL550 MDI,Mahindra,2018,588.0,Diesel,385000.0,False,222
+Honda City ZX VTEC,Honda,2008,45000.0,Petrol,110000.0,False,225
+Mercedes Benz GLA Class 200 CDI Sport,Mercedes-Benz,2015,20000.0,Diesel,2000000.0,False,231
+Tata Indigo eCS LX TDI BS III,Tata,2016,175400.0,Diesel,320000.0,False,238
+Honda City,Honda,2012,45000.0,Petrol,399999.0,False,242
+Honda City,Honda,2015,39000.0,Diesel,599999.0,False,243
+Maruti Suzuki Esteem VXi BS III,Maruti,2006,45000.0,Petrol,95000.0,False,256
+Renault Duster 85 PS RxE Diesel,Renault,2014,59000.0,Diesel,489999.0,False,272
+Renault Kwid 1.0 RXT AMT,Renault,2018,10000.0,Petrol,349999.0,False,277
+Hyundai Santro Xing XO eRLX Euro III,Hyundai,2000,56450.0,Petrol,59000.0,False,284
+Chevrolet Beat LS Petrol,Chevrolet,2015,32700.0,Petrol,220000.0,False,290
+Tata Indigo CS LS DiCOR,Tata,2009,46000.0,Diesel,72500.0,False,301
+Mahindra Scorpio VLX Special Edition BS III,Mahindra,2004,160000.0,Diesel,230000.0,False,303
+Honda City,Honda,2011,55000.0,Petrol,284999.0,False,312
+Honda City,Honda,2015,39000.0,Petrol,644999.0,False,315
+Skoda Laura,Skoda,2012,44000.0,Diesel,349999.0,False,319
+Mahindra XUV500,Mahindra,2013,80000.0,Diesel,689999.0,False,329
+Hyundai i20 Active,Hyundai,2015,35000.0,Diesel,574999.0,False,351
+Hyundai i10 Sportz,Hyundai,2012,34000.0,Petrol,230000.0,False,358
+Honda City 1.5 V MT Exclusive,Honda,2010,400000.0,Petrol,240000.0,False,362
+Chevrolet Beat Diesel,Chevrolet,2017,62000.0,Diesel,150000.0,False,383
+Maruti Suzuki Omni Limited Edition,Maruti,2001,70000.0,Petrol,70000.0,False,404
+Hyundai Elite i20 Sportz 1.2,Hyundai,2018,7800.0,Petrol,600000.0,False,406
+Maruti Suzuki Alto 800 Lxi,Maruti,2017,60000.0,Petrol,240000.0,False,408
+Maruti Suzuki Alto LXi BS III,Maruti,2011,32000.0,Petrol,155000.0,False,409
+Maruti Suzuki Alto K10 VXi,Maruti,2014,22000.0,Petrol,270000.0,False,415
+Hyundai i20 Magna O 1.2,Hyundai,2013,35000.0,Petrol,310000.0,False,419
+Renault Duster 85 PS RxL Explore LE,Renault,2015,65000.0,Diesel,715000.0,False,420
+Chevrolet Spark LS 1.0,Chevrolet,2010,23000.0,Petrol,95000.0,False,424
+Mahindra TUV300 T8,Mahindra,2018,4500.0,Diesel,1000000.0,False,425
+Nissan X Trail Select Variant,Nissan,2019,300.0,Diesel,1200000.0,False,427
+Toyota Fortuner 3.0 4x4 MT,Toyota,2010,131000.0,Diesel,940000.0,False,430
+Honda Amaze 1.5 E i DTEC,Honda,2016,160000.0,Diesel,240000.0,False,443
+Ford Figo Petrol LXI,Ford,2011,75000.0,Petrol,175000.0,False,461
+Hyundai i10 Magna 1.2 Kappa2,Hyundai,2008,100200.0,Petrol,275000.0,False,468
+Tata Tigor Revotron XZ,Tata,2019,100.0,Diesel,650000.0,False,485
+Maruti Suzuki 800,Maruti,2001,81876.0,Petrol,55000.0,False,486
+Maruti Suzuki Swift VXI BSIII,Maruti,2007,62000.0,Petrol,130000.0,False,493
+Maruti Suzuki Omni Select Variant,Maruti,2014,6020.0,Petrol,190000.0,False,495
+Maruti Suzuki Wagon R LXI BS IV,Maruti,2014,18500.0,Petrol,250000.0,False,500
+Maruti Suzuki Wagon R,Maruti,2007,7000.0,Petrol,120000.0,False,501
+Maruti Suzuki Zen Estilo LXI Green CNG,Maruti,2008,23000.0,Petrol,135000.0,False,505
+Renault Kwid RXT,Renault,2019,1000.0,Petrol,370000.0,False,508
+Hyundai Eon Magna Plus,Hyundai,2014,35000.0,Petrol,190000.0,False,512
+Honda City 1.5 S MT,Honda,2014,22000.0,Petrol,499000.0,False,513
+Maruti Suzuki Ertiga VDi,Maruti,2012,51000.0,Diesel,480000.0,False,527
+Hyundai Verna Fluidic New,Hyundai,2012,10000.0,Diesel,350000.0,False,535
+Hyundai Verna 1.6 SX VTVT AT,Hyundai,2019,2000.0,Petrol,900000.0,False,544
+Ford EcoSport Trend 1.5 Ti VCT,Ford,2017,10000.0,Petrol,580000.0,False,550
+Hyundai Fluidic Verna 1.6 CRDi SX,Hyundai,2013,117000.0,Diesel,350000.0,False,552
+Chevrolet Cruze LTZ AT,Chevrolet,2014,41000.0,Diesel,400000.0,False,558
+Toyota Etios Liva GD,Toyota,2012,20000.0,Diesel,380000.0,False,571
+Renault Duster 85PS Diesel RxL Optional with Nav,Renault,2013,57923.0,Diesel,401919.0,False,572
+Maruti Suzuki Alto 800 Lxi,Maruti,2017,6200.0,Petrol,280000.0,False,574
+Toyota Etios Liva G,Toyota,2014,24652.0,Petrol,160000.0,False,576
+Maruti Suzuki Celerio VDi,Maruti,2018,37000.0,Petrol,310000.0,False,584
+Maruti Suzuki Alto K10 LXi CNG,Maruti,2009,62000.0,Petrol,90000.0,False,597
+Renault Duster 110 PS RxZ Diesel,Renault,2013,39000.0,Diesel,435000.0,False,600
+Maruti Suzuki Swift,Maruti,2006,48247.0,Petrol,189700.0,False,602
+Maruti Suzuki Ertiga,Maruti,2012,39000.0,Diesel,389700.0,False,603
+Mahindra Xylo E8,Mahindra,2009,64000.0,Diesel,295000.0,False,610
+Chevrolet Beat Diesel,Chevrolet,2011,56000.0,Diesel,125000.0,False,622
+Maruti Suzuki Zen LXi BS III,Maruti,2002,10544.0,Petrol,95000.0,False,628
+Mahindra Scorpio SLX 2.6 Turbo 8 Str,Mahindra,2008,70000.0,Diesel,300000.0,False,630
+Hyundai Elite i20 Sportz 1.2,Hyundai,2017,15000.0,Petrol,550000.0,False,632
+Ford Ikon 1.6 Nxt,Ford,2003,50000.0,Petrol,60000.0,False,633
+Nissan Sunny XL,Nissan,2011,52000.0,Petrol,230000.0,False,637
+Toyota Innova 2.0 G4,Toyota,2012,80000.0,Diesel,600000.0,False,644
+Hyundai Elite i20 Asta 1.2,Hyundai,2015,22000.0,Petrol,500000.0,False,647
+Hyundai Eon Era Plus,Hyundai,2013,39700.0,Petrol,190000.0,False,656
+Maruti Suzuki Swift ZXi 1.2 BS IV,Maruti,2015,22000.0,Petrol,475000.0,False,670
+Maruti Suzuki Ertiga LDi,Maruti,2013,48000.0,Diesel,475000.0,False,673
+Maruti Suzuki Alto K10 VXi AMT,Maruti,2016,38000.0,Petrol,270000.0,False,674
+Honda City 1.5 EXi New,Honda,2005,68000.0,Petrol,120000.0,False,677
+Tata Sumo Gold LX BS IV,Tata,2014,116000.0,Diesel,275000.0,False,683
+Maruti Suzuki Swift Dzire VXi 1.2 BS IV,Maruti,2009,59000.0,Petrol,210000.0,False,684
+Renault Duster,Renault,2014,7400.0,Diesel,800000.0,False,688
+Maruti Suzuki Ertiga Vxi,Maruti,2012,200000.0,Diesel,1000000.0,False,690
+Renault Duster RxL Petrol,Renault,2015,36000.0,Petrol,550000.0,False,709
+Maruti Suzuki Baleno Zeta 1.2,Maruti,2018,1000.0,Petrol,690000.0,False,711
+Mahindra Scorpio LX BS III,Mahindra,2009,95500.0,Diesel,320000.0,False,715
+Maruti Suzuki Zen LXi BS III,Maruti,2004,56000.0,Petrol,68000.0,False,716
+Audi A3 Cabriolet 40 TFSI,Audi,2015,12516.0,Petrol,3100000.0,False,719
+Mahindra Xylo D2 BS IV,Mahindra,2011,56000.0,Diesel,390000.0,False,741
+Tata Indica V2 DLS BS III,Tata,2009,30600.0,Diesel,90000.0,False,743
+Hyundai Grand i10 Magna 1.2 Kappa VTVT,Hyundai,2017,2550.0,Petrol,424999.0,False,745
+Honda City 1.5 S Inspire,Honda,2005,68000.0,Petrol,115000.0,False,749
+Tata Tiago Revotron XM,Tata,2018,3500.0,Petrol,430000.0,False,761
+Maruti Suzuki Zen LXi BS III,Maruti,2006,32000.0,Petrol,71000.0,False,765
+Hyundai Santro,Hyundai,2002,47000.0,Petrol,60000.0,False,771
+Fiat Linea Emotion 1.4 L T Jet Petrol,Fiat,2009,64000.0,Petrol,120000.0,False,772
+Ford Ikon 1.3 Flair Josh 100,Ford,2008,46000.0,Petrol,95000.0,False,773
+Maruti Suzuki Omni E 8 STR BS IV,Maruti,2017,8000.0,Petrol,240000.0,False,774
+Tata Indigo eCS,Tata,2016,150000.0,Diesel,130000.0,False,790
+Hyundai Eon D Lite Plus,Hyundai,2013,20000.0,Petrol,170000.0,False,794
+Hyundai i10 Magna 1.2 Kappa2,Hyundai,2009,33000.0,Petrol,400000.0,False,815
+Maruti Suzuki Ritz,Maruti,2010,38000.0,Diesel,150000.0,False,823
+Tata Indica V2 DLX BS III,Tata,2005,80000.0,Diesel,60000.0,False,829
+Toyota Innova 2.5 E 8 STR,Toyota,2012,75000.0,Diesel,750000.0,False,831
+Mahindra KUV100,Mahindra,2016,26500.0,Petrol,380000.0,False,835
+Mahindra KUV100 K8 6 STR,Mahindra,2019,2875.0,Petrol,560000.0,False,836
+Tata Indica V2,Tata,2005,80000.0,Diesel,39999.0,False,839
+Maruti Suzuki Alto 800 Lx,Maruti,2019,1500.0,Petrol,400000.0,False,843
+Maruti Suzuki Alto 800,Maruti,2016,2450.0,Petrol,250000.0,False,846
+Toyota Etios G,Toyota,2013,42000.0,Petrol,265000.0,False,860
+Toyota Qualis,Toyota,2003,100000.0,Diesel,180000.0,False,862
+Tata Zest XE 75 PS Diesel,Tata,2017,120000.0,Diesel,290000.0,False,866
+Mahindra Quanto C4,Mahindra,2013,63000.0,Diesel,325000.0,False,867
+Maruti Suzuki Ritz VXI ABS,Maruti,2011,50000.0,Petrol,270000.0,False,883

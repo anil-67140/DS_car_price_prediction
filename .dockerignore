@@ -1,16 +1,6 @@
 .git
-.github
-data
-reports/figures
-notebooks
-tests
-mlruns
-artifacts/mlruns
-artifacts/checkpoints
-artifacts/optuna
-artifacts/logs
-__pycache__
-*.pyc
+**/__pycache__
 .venv
-.env
-kaggle.json
+notebooks
+collab trained/data/raw_*
+collab trained/models/[!c]*
