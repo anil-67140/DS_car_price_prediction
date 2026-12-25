@@ -11,3 +11,7 @@ kaggle.json
 # big model files stay local
 collab trained/models/*
 !collab trained/models/.gitkeep
+
+/artifacts/
+/data/
+/reports/
